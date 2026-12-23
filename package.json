@@ -12,6 +12,6 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "description": "Consulta de dados do futebol brasileiro (Brasileirão e campeonatos por clube), sem banco de dados, usando a API-Football."
 }
